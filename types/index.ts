@@ -172,6 +172,7 @@ export interface CampaignCard {
   id: string;
   cover_image: string;
   brand_name: string;
+  title: string;
   payout: string;
   budget_progress: number;
   platforms: Platform[];

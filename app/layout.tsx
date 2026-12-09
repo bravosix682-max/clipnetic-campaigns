@@ -18,6 +18,9 @@ export const metadata: Metadata = {
 	description: "Campaigns for clipping and UGC creators",
 };
 
+const whopAppId =
+	process.env.NEXT_PUBLIC_WHOP_APP_ID || "build-placeholder-app-id";
+
 export default function RootLayout({
 	children,
 }: Readonly<{
@@ -28,7 +31,7 @@ export default function RootLayout({
 			<body
 				className={`${geistSans.variable} ${geistMono.variable} antialiased`}
 			>
-				<WhopApp>{children}</WhopApp>
+				<WhopApp sdkOptions={{ appId: whopAppId }}>{children}</WhopApp>
 			</body>
 		</html>
 	);

@@ -11,10 +11,10 @@ export const ClipperDashboard: React.FC = () => {
   const [filterPlatform, setFilterPlatform] = useState<Platform | 'All'>('All');
 
   const campaignCards: CampaignCard[] = [
-    { id: 'camp_001', cover_image: 'https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400&h=250&fit=crop', brand_name: 'Clipnetic', payout: '$1.00 per 1,000 views', budget_progress: 67, platforms: ['YouTube', 'TikTok', 'Instagram'], tags: ['Lifestyle', 'Travel'], join_url: '/clipper' },
-    { id: 'camp_002', cover_image: 'https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=400&h=250&fit=crop', brand_name: 'Clipnetic', payout: '$250 per approved post', budget_progress: 50, platforms: ['YouTube', 'TikTok'], tags: ['Business', 'Entrepreneurship'], join_url: '/clipper' },
-    { id: 'camp_003', cover_image: 'https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&h=250&fit=crop', brand_name: 'Clipnetic', payout: '$1.50 per 1,000 views', budget_progress: 60, platforms: ['YouTube', 'TikTok', 'Instagram'], tags: ['Gaming', 'Tech'], join_url: '/clipper' },
-    { id: 'camp_004', cover_image: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=250&fit=crop', brand_name: 'Clipnetic', payout: '$0.75 per 1,000 views', budget_progress: 40, platforms: ['YouTube', 'TikTok', 'Instagram'], tags: ['Fitness', 'Health'], join_url: '/clipper' },
+    { id: 'camp_001', cover_image: 'https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400&h=250&fit=crop', brand_name: 'Clipnetic', title: 'Summer Creator Sprint', payout: '$1.00 per 1,000 views', budget_progress: 67, platforms: ['YouTube', 'TikTok', 'Instagram'], tags: ['Lifestyle', 'Travel'], join_url: '/clipper' },
+    { id: 'camp_002', cover_image: 'https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=400&h=250&fit=crop', brand_name: 'Clipnetic', title: 'The Founder Files', payout: '$250 per approved post', budget_progress: 50, platforms: ['YouTube', 'TikTok'], tags: ['Business', 'Entrepreneurship'], join_url: '/clipper' },
+    { id: 'camp_003', cover_image: 'https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&h=250&fit=crop', brand_name: 'Clipnetic', title: 'Level Up Gaming', payout: '$1.50 per 1,000 views', budget_progress: 60, platforms: ['YouTube', 'TikTok', 'Instagram'], tags: ['Gaming', 'Tech'], join_url: '/clipper' },
+    { id: 'camp_004', cover_image: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=250&fit=crop', brand_name: 'Clipnetic', title: 'Move Better Daily', payout: '$0.75 per 1,000 views', budget_progress: 40, platforms: ['YouTube', 'TikTok', 'Instagram'], tags: ['Fitness', 'Health'], join_url: '/clipper' },
   ];
 
   const monthlyProgress = [84000, 120000, 145000, 110000, 160000, 190000, 284000];
