@@ -1,0 +1,14 @@
+@layer theme, base, frosted_ui, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css" layer(utilities);
+@import "@whop/react/styles.css" layer(frosted_ui);
+@config '../tailwind.config.ts';
+@theme { --color-background:#0c0a12; --color-textPrimary:#f4efe9; --color-textMuted:#a79d94; }
+:root { --bg:#0c0a12; --panel:#14101e; --card:#14101e; --soft:#201830; --border:#261e35; --text:#f4efe9; --muted:#a79d94; }
+html,body { min-height:100%; }
+body { background:var(--bg); color:var(--text); font-family:Arial,Helvetica,sans-serif; overflow-x:hidden; }
+* { box-sizing:border-box; }
+@layer utilities { .text-shadow{text-shadow:0 2px 4px rgba(0,0,0,.3);} .gradient-text{background:linear-gradient(135deg,#a855f7 0%,#7c5cff 45%,#06b6d4 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;} }
+@media (max-width:760px){.mobile-hidden{display:none}.mobile-full{width:100vw!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
